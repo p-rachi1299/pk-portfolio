@@ -1,0 +1,543 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prachi Kalekar | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f5fc;
+            color: #302942;
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar */
+        header {
+            background: #39245f;
+            padding: 18px 7%;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            color: white;
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #e9a9c5;
+        }
+
+        /* Home Section */
+        .hero {
+            min-height: 430px;
+            padding: 60px 9%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+            background: linear-gradient(
+                120deg, #eee8fa, #fcecf3
+            );
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hello {
+            color: #6842a6;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        h1 {
+            color: #39245f;
+            font-size: 52px;
+            margin: 10px 0;
+        }
+
+        .hero p {
+            color: #716b7d;
+            margin: 15px 0 25px;
+        }
+
+        .profile {
+            width: 210px;
+            height: 210px;
+            border-radius: 50%;
+            background: linear-gradient(
+                135deg, #6842a6, #b77cae
+            );
+            border: 9px solid white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 60px;
+            font-weight: bold;
+            box-shadow: 0 10px 30px #6842a633;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #6842a6;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #39245f;
+        }
+
+        /* Common Section */
+        section {
+            padding: 50px 9% 10px;
+        }
+
+        .section-title {
+            color: #39245f;
+            font-size: 28px;
+            margin-bottom: 22px;
+        }
+
+        .section-title::after {
+            content: "";
+            display: block;
+            width: 55px;
+            height: 4px;
+            background: #e9a9c5;
+            margin-top: 7px;
+            border-radius: 5px;
+        }
+
+        /* Cards */
+        .card {
+            background: white;
+            border: 1px solid #eee7f5;
+            border-radius: 16px;
+            padding: 24px;
+            box-shadow: 0 5px 20px #39245f0d;
+        }
+
+        .card h3 {
+            color: #6842a6;
+            margin-bottom: 8px;
+        }
+
+        .card p {
+            color: #716b7d;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        /* Skills */
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            background: #eee8fa;
+            color: #39245f;
+            padding: 9px 17px;
+            border-radius: 25px;
+            font-weight: bold;
+            border: 1px solid #dfd2f2;
+        }
+
+        /* Project */
+        .project {
+            border-left: 5px solid #e9a9c5;
+        }
+
+        /* Certifications */
+        .certificate {
+            padding: 12px 0;
+            border-bottom: 1px solid #eee7f5;
+        }
+
+        .certificate:last-child {
+            border-bottom: none;
+        }
+
+        /* Lists */
+        ul {
+            padding-left: 20px;
+            color: #716b7d;
+        }
+
+        li {
+            margin: 6px 0;
+        }
+
+        /* Contact */
+        .contact a {
+            color: #6842a6;
+            text-decoration: none;
+        }
+
+        .contact a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            margin-top: 50px;
+            background: #39245f;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 700px) {
+
+            nav {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+                font-size: 13px;
+            }
+
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            h1 {
+                font-size: 38px;
+            }
+
+            .profile {
+                width: 160px;
+                height: 160px;
+                font-size: 45px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding-left: 7%;
+                padding-right: 7%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <div class="logo">Prachi.</div>
+
+            <div>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <div class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="hello">Hello, I'm</div>
+
+            <h1>Prachi Kalekar</h1>
+
+            <p>
+                B.Sc. Computer Applications student passionate
+                about technology, learning new skills and
+                creating practical projects.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+
+        </div>
+
+        <div class="profile">PK</div>
+
+    </div>
+
+    <!-- About -->
+    <section id="about">
+
+        <h2 class="section-title">About Me</h2>
+
+        <div class="card">
+            <p>
+                I am currently pursuing my third year of
+                B.Sc. (Computer Applications).
+
+                I am seeking an opportunity to apply my
+                knowledge, develop my technical skills,
+                gain practical experience and contribute
+                to an organization while building a
+                successful career.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>B.Sc. Computer Applications (TY)</h3>
+                <p>
+                    Pratibha College of Commerce and
+                    Computer Studies
+                </p>
+                <p>Currently Pursuing</p>
+                <p>Expected Graduation: 2027</p>
+                <p>SPPU</p>
+            </div>
+
+            <div class="card">
+                <h3>HSC (12th)</h3>
+                <p>65.50%</p>
+                <p>Passing Year: 2024</p>
+                <p>
+                    Shree Mhalsankant Junior College,
+                    Akurdi, Pune
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>SSC (10th)</h3>
+                <p>86.40%</p>
+                <p>Passing Year: 2022</p>
+                <p>
+                    Shree Chatrapati Shivaji Highschool,
+                    Karanjani
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+
+        <h2 class="section-title">Technical Skills</h2>
+
+        <div class="card skills">
+
+            <span class="skill">C</span>
+            <span class="skill">C++</span>
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">MySQL</span>
+            <span class="skill">MS Office</span>
+            <span class="skill">Computer Networking</span>
+            <span class="skill">Basic Data Structures</span>
+            <span class="skill">DBMS Fundamentals</span>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+
+        <h2 class="section-title">Academic Project</h2>
+
+        <div class="card project">
+
+            <h3>
+                Password-Protected Door Lock System
+                Using Arduino
+            </h3>
+
+            <p>
+                Integrated a keypad, servo motor, buzzer
+                and I2C LCD to authenticate users and
+                display the system status.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications">
+
+        <h2 class="section-title">Certifications</h2>
+
+        <div class="card">
+
+            <div class="certificate">
+                <h3>Master Data Management for Beginners - TCS</h3>
+                <p>
+                    Gained foundational knowledge of Master
+                    Data Management, data quality and
+                    data governance.
+                </p>
+            </div>
+
+            <div class="certificate">
+                <h3>Digital Productivity with AI - P2E</h3>
+                <p>
+                    Developed skills in using AI for smarter
+                    communication, content creation and
+                    task management.
+                </p>
+            </div>
+
+            <div class="certificate">
+                <h3>Hands-on Drone Workshop</h3>
+                <p>
+                    Learned the basics of drone operation,
+                    safety and practical flight handling.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Soft Skills -->
+    <section id="more">
+
+        <h2 class="section-title">More About Me</h2>
+
+        <div class="grid">
+
+            <div class="card">
+
+                <h3>Soft Skills</h3>
+
+                <ul>
+                    <li>Self Motivation</li>
+                    <li>Presentation Skills</li>
+                    <li>Active Listening</li>
+                    <li>Quick Learning</li>
+                    <li>Adaptability</li>
+                </ul>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Activities & Languages</h3>
+
+                <ul>
+                    <li>Participated in workshops and seminars</li>
+                    <li>Attended technical training programs</li>
+                    <li>English</li>
+                    <li>Hindi</li>
+                    <li>Marathi</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="grid contact">
+
+            <div class="card">
+                <h3>Location</h3>
+                <p>Pune, Maharashtra</p>
+            </div>
+
+            <div class="card">
+                <h3>Phone</h3>
+                <p>
+                    <a href="tel:+919322702050">
+                        +91 9322702050
+                    </a>
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Email</h3>
+                <p>
+                    <a href="mailto:prachikalekar29@gmail.com">
+                        prachikalekar29@gmail.com
+                    </a>
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>LinkedIn</h3>
+                <p>
+                    <a href="https://www.linkedin.com/in/prachi-kalekar-855555361"
+                       target="_blank">
+                        View LinkedIn Profile
+                    </a>
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 Prachi Kalekar | Personal Portfolio
+        </p>
+    </footer>
+
+</body>
+</html>
